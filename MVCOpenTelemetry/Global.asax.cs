@@ -84,7 +84,7 @@ namespace MVCOpenTelemetry
             var builder = Sdk.CreateTracerProviderBuilder()
                 .ConfigureResource(configureResource)
                 .AddAspNetInstrumentation()
-                .AddSqlClientInstrumentation(options => options.SetDbStatementForText = true)
+                .AddSqlClientInstrumentation()
                 .AddHttpClientInstrumentation();
 
             if (UseOTLP())
